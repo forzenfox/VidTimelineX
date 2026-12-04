@@ -7,7 +7,7 @@ on:
 
 jobs:
   update-and-deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       contents: write  # 写入内容的权限
       pull-requests: write  # 创建PR的权限
